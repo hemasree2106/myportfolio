@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>SKV Software Solutions</title>
+  <meta content="" name="descriptison">
+  <meta content="" name="keywords">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,700,700i|Roboto:100,300,400,500,700|Philosopher:400,400i,700,700i" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/animate.css/animate.min.css" rel="stylesheet">
+  <link href="assets/vendor/font-awesome/css/font-awesome.min.css" rel="stylesheet">
+  <link href="assets/vendor/modal-video/css/modal-video.min.css" rel="stylesheet">
+  <link href="assets/vendor/owl.carousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+  <!-- Template Main CSS File -->
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- ======= Header ======= -->
+  <header id="header" class="header header-hide">
+    <div class="container">
+
+      <div id="logo" class="pull-left">
+        <h1><a href="#body" class="scrollto"><span>SKV</span>Software Solutions</a></h1>
+        <!-- Uncomment below if you prefer to use an image logo -->
+        <!-- <a href="#body"><img src="assets/img/logo.png" alt="" title="" /></a>-->
+      </div>
+
+      <nav id="nav-menu-container">
+        <ul class="nav-menu">
+          <li class="menu-active"><a href="#hero">Home</a></li>
+          <li><a href="#about-us">About</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#screenshots">Screenshots</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav><!-- #nav-menu-container -->
+    </div>
+  </header><!-- End Header -->
+
+  <!-- ======= Hero Section ======= -->
+  <section id="hero" class="wow fadeIn">
+    <div class="hero-container">
+	 <br></br>
+      <h1>Welcome to SKV Software Solutions</h1>
+      <h2>We do Apps and Games as a Hobby.</h2>
+      <img src="assets/img/hero-img.png" alt="Hero Imgs">
+      <a href="#get-started" class="btn-get-started scrollto">Get Started</a>
+      <div class="btns">
+        <a href="#"><i class="fa fa-apple fa-3x"></i> App Store</a>
+        <a href="#"><i class="fa fa-play fa-3x"></i> Google Play</a>
+        <a href="#"><i class="fa fa-windows fa-3x"></i> Windows</a>
+      </div>
+    </div>
+  </section><!-- End Hero Section -->
+
+  <main id="main">
+
+    <!-- ======= Get Started Section ======= -->
+    <section id="get-started" class="padd-section text-center wow fadeInUp">
+
+      <div class="container">
+        <div class="section-title text-center">
+
+          <h2>We develop innovative and creative Apps & Games.</h2>
+          <p class="separator">Mobile Apps | Desktop Apps | IOT Solutions</p>
+
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="row">
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-block">
+
+              <img src="assets/img/svg/cloud.svg" alt="img" class="img-fluid">
+              <h4>introducing Jurassic Dino Movie Maker</h4>
+              <p>Create dinosaur movies using our App.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-block">
+
+              <img src="assets/img/svg/planet.svg" alt="img" class="img-fluid">
+              <h4>user friendly interface</h4>
+              <p>Easiest way to create 3D dinosaur videos.</p>
+
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-block">
+
+              <img src="assets/img/svg/asteroid.svg" alt="img" class="img-fluid">
+              <h4>app everyone love</h4>
+              <p>Create unlimited videos both in SD and HD Quality.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </section><!-- End Get Started Section -->
+
+    <!-- ======= About Us Section ======= -->
+    <section id="about-us" class="about-us padd-section wow fadeInUp">
+      <div class="container">
+        <div class="row justify-content-center">
+
+          <div class="col-md-5 col-lg-3">
+            <img src="assets/img/about-img.png" alt="About">
+          </div>
+
+          <div class="col-md-7 col-lg-5">
+            <div class="about-content">
+
+              <h1><span>Jurassic Dino Movie Maker</span></h1>
+              <p>Create dino movies using this app now it is available on Playstore.</p>
+
+              <ul class="list-unstyled">
+                <li><i class="fa fa-angle-right"></i>Creative Design</li>
+                <li><i class="fa fa-angle-right"></i>Retina Ready</li>
+                <li><i class="fa fa-angle-right"></i>Easy to Use</li>
+                <li><i class="fa fa-angle-right"></i>Unlimited Features</li>
+              </ul>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section><!-- End About Us Section -->
+
+    <!-- ======= Features Section ======= -->
+    <section id="features" class="padd-section text-center wow fadeInUp">
+
+      <div class="container">
+        <div class="section-title text-center">
+          <h2>Amazing Features.</h2>
+          <p class="separator">Make fun dino movies and videos.</p>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="row">
+
+          <div class="col-md-6 col-lg-3">
+            <div class="feature-block">
+              <img src="assets/img/svg/paint-palette.svg" alt="img" class="img-fluid">
+              <h4>creative design</h4>
+              <p>Share it with your friends and family.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="feature-block">
+              <img src="assets/img/svg/vector.svg" alt="img" class="img-fluid">
+              <h4>Retina Ready</h4>
+              <p>Easy and simple UI with attractive colors and eye catchy attraction.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="feature-block">
+              <img src="assets/img/svg/design-tool.svg" alt="img" class="img-fluid">
+              <h4>easy to use</h4>
+              <p>Simplest way for creating dino movies by just using your Mobile.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="feature-block">
+              <img src="assets/img/svg/asteroid.svg" alt="img" class="img-fluid">
+              <h4>Free Updates</h4>
+              <p>Stay Tuned for latest updates on Google Play. For creative features and unique concepts.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section><!-- End Features Section -->
+
+    <!-- ======= Screenshots Section ======= -->
+    <section id="screenshots" class="padd-section text-center wow fadeInUp">
+
+      <div class="container">
+        <div class="section-title text-center">
+          <h2>App Gallery</h2>
+          <p class="separator">Amazing 3D Dino Movie Creation and Innovative Worlds.</p>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="owl-carousel owl-theme">
+
+          <div><img src="assets/img/screen/1.jpg" alt="img"></div>
+          <div><img src="assets/img/screen/2.jpg" alt="img"></div>
+          <div><img src="assets/img/screen/3.jpg" alt="img"></div>
+          <div><img src="assets/img/screen/4.jpg" alt="img"></div>
+          <div><img src="assets/img/screen/5.jpg" alt="img"></div>
+          <div><img src="assets/img/screen/6.jpg" alt="img"></div>
+          <div><img src="assets/img/screen/7.jpg" alt="img"></div>
+        </div>
+      </div>
+
+    </section><!-- End Screenshots Section -->
+    <!-- ======= Team Section ======= -->
+    <section id="team" class="padd-section text-center wow fadeInUp">
+
+      <div class="container">
+        <div class="section-title text-center">
+
+          <h2>Team Member</h2>
+          <p class="separator">We are working professionals doing this as a Hobby.</p>
+
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="row">
+
+          <div class="col-md-6 col-md-4 col-lg-3">
+            <div class="team-block bottom">
+              <img src="assets/img/team/1.jpg" class="img-responsive" alt="img">
+              <div class="team-content">
+                <ul class="list-unstyled">
+                  <li><a href="#"><i class="fa fa-facebook"></i></a></li>
+                  <li><a href="#"><i class="fa fa-twitter"></i></a></li>
+                  <li><a href="#"><i class="fa fa-linkedin"></i></a></li>
+                </ul>
+                <span>Ceo</span>
+                <h4>Suresh KV</h4>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-md-4 col-lg-3">
+            <div class="team-block bottom">
+              <img src="assets/img/team/2.jpg" class="img-responsive" alt="img">
+              <div class="team-content">
+                <ul class="list-unstyled">
+                  <li><a href="#"><i class="fa fa-facebook"></i></a></li>
+                  <li><a href="#"><i class="fa fa-twitter"></i></a></li>
+                  <li><a href="#"><i class="fa fa-linkedin"></i></a></li>
+                </ul>
+                <span>Cto</span>
+                <h4>Mahesh Mudinoor</h4>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section><!-- End Team Section -->
+
+    <!-- ======= Newsletter Section ======= -->
+    <section id="newsletter" class="newsletter text-center wow fadeInUp">
+      <div class="overlay padd-section">
+        <div class="container">
+
+          <div class="row justify-content-center">
+            <div class="col-md-9 col-lg-6">
+              <form class="form-inline" method="POST" action="#">
+
+                <input type="email" class="form-control " placeholder="Email Adress" name="email">
+                <button type="submit" class="btn btn-default"><i class="fa fa-location-arrow"></i>Subscribe</button>
+
+              </form>
+
+            </div>
+          </div>
+
+          <ul class="list-unstyled">
+            <li><a href="#"><i class="fa fa-facebook"></i></a></li>
+            <li><a href="#"><i class="fa fa-twitter"></i></a></li>
+            <li><a href="#"><i class="fa fa-google-plus"></i></a></li>
+            <li><a href="#"><i class="fa fa-linkedin"></i></a></li>
+          </ul>
+
+        </div>
+      </div>
+    </section><!-- End Newsletter Section -->
+
+    <!-- ======= Contact Section ======= -->
+    <section id="contact" class="padd-section wow fadeInUp">
+
+      <div class="container">
+        <div class="section-title text-center">
+          <h2>Contact</h2>
+          <p class="separator">Join us to change the World.</p>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="row justify-content-center">
+
+          <div class="col-lg-3 col-md-4">
+
+            <div class="info">
+              <div>
+                <i class="fa fa-map-marker"></i>
+                <p>Kodichikanalli <br>Bengaluru KA 560076 IN</p>
+              </div>
+
+              <div class="email">
+                <i class="fa fa-envelope"></i>
+                <p>	support@skvsoftwaresolutions.com</p>
+              </div>
+
+              <div>
+                <i class="fa fa-phone"></i>
+                <p></p>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <a href="#" class="twitter"><i class="fa fa-twitter"></i></a>
+              <a href="#" class="facebook"><i class="fa fa-facebook"></i></a>
+              <a href="#" class="instagram"><i class="fa fa-instagram"></i></a>
+              <a href="#" class="google-plus"><i class="fa fa-google-plus"></i></a>
+              <a href="#" class="linkedin"><i class="fa fa-linkedin"></i></a>
+            </div>
+
+          </div>
+
+          <div class="col-lg-5 col-md-8">
+            <div class="form">
+              <form action="forms/contact.php" method="post" role="form" class="php-email-form">
+                <div class="form-group">
+                  <input type="text" name="name" class="form-control" id="name" placeholder="Your Name" data-rule="minlen:4" data-msg="Please enter at least 4 chars" />
+                  <div class="validate"></div>
+                </div>
+                <div class="form-group">
+                  <input type="email" class="form-control" name="email" id="email" placeholder="Your Email" data-rule="email" data-msg="Please enter a valid email" />
+                  <div class="validate"></div>
+                </div>
+                <div class="form-group">
+                  <input type="text" class="form-control" name="subject" id="subject" placeholder="Subject" data-rule="minlen:4" data-msg="Please enter at least 8 chars of subject" />
+                  <div class="validate"></div>
+                </div>
+                <div class="form-group">
+                  <textarea class="form-control" name="message" rows="5" data-rule="required" data-msg="Please write something for us" placeholder="Message"></textarea>
+                  <div class="validate"></div>
+                </div>
+                <div class="mb-3">
+                  <div class="loading">Loading</div>
+                  <div class="error-message"></div>
+                  <div class="sent-message">Your message has been sent. Thank you!</div>
+                </div>
+                <div class="text-center"><button type="submit">Send Message</button></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section><!-- End Contact Section -->
+
+  </main><!-- End #main -->
+
+  <!-- ======= Footer ======= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+
+        <div class="col-md-12 col-lg-4">
+          <div class="footer-logo">
+
+            <a class="navbar-brand" href="#">SKV Software Solutions.</a>
+            <p>We are experts in providing Mobile Software solutions across different domains.</p>
+
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-md-3 col-lg-2">
+          <div class="list-menu">
+
+            <h4>About Us</h4>
+
+            
+            <ul class="list-unstyled">
+              <li><a href="#">Our Culture</a></li>
+              <li><a href="#">Our Teams</a></li>
+              <li><a href="#">Our Future</a></li>
+              <li><a href="#">Our Acheivements</a></li>
+            </ul>
+
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-md-3 col-lg-2">
+          <div class="list-menu">
+
+		   <h4>Technologies</h4>
+
+           <ul class="list-unstyled">
+              <li><a href="#">Unity 3D</a></li>
+              <li><a href="#">Blender</a></li>
+              <li><a href="#">Android & iOS</a></li>
+              <li><a href="#">Abobe Pack</a></li>
+            </ul>
+
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-md-3 col-lg-2">
+          <div class="list-menu">
+
+            <h4>Contact us</h4>
+
+            <ul class="list-unstyled">
+			<li class="email"><a href="mailto:ceo@bskstudios.co.in?subject=Hello CEO,">Chief Exec.</a></li>
+			<li class="email"><a href="mailto:cto@bskstudios.co.in?subject=Hello CTO,">Chief Tech.</a></li>
+			<li class="email"><a href="mailto:admin@bskstudios.co.in?subject=Hello Admin,">Admin Team</a></li>
+			<li class="email"><a href="mailto:hr@bskstudios.co.in?subject=Hello HR,">Hr Team</a></li>
+            </ul>
+
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-md-3 col-lg-2">
+          <div class="list-menu">
+
+            <h4>Hiring</h4>
+
+            <ul class="list-unstyled">
+              <li><a href="#">Unity Jobs</a></li>
+              <li><a href="#">Android & iOS Jobs</a></li>
+              <li><a href="#">3D Modeling Jobs</a></li>
+              <li><a href="#">VFX Jobs</a></li>
+            </ul>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="copyrights">
+      <div class="container">
+        <p>&copy; Copyrights BSK Studios. All rights reserved.</p>
+      </div>
+    </div>
+
+  </footer><!-- End  Footer -->
+
+  <a href="#" class="back-to-top"><i class="fa fa-chevron-up"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/jquery/jquery.min.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/jquery.easing/jquery.easing.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/wow/wow.min.js"></script>
+  <script src="assets/vendor/modal-video/js/modal-video.min.js"></script>
+  <script src="assets/vendor/owl.carousel/owl.carousel.min.js"></script>
+  <script src="assets/vendor/superfish/superfish.min.js"></script>
+  <script src="assets/vendor/hoverIntent/hoverIntent.js"></script>
+
+  <!-- Template Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
